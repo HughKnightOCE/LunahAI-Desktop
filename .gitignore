@@ -1,0 +1,8 @@
+# Whitelist strategy: Ignore everything by default
+*
+
+# Allow the README and this gitignore file
+!README.md
+!/.gitignore
+!/assets/
+!/assets/**
